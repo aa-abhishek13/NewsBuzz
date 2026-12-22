@@ -1,17 +1,18 @@
-# RedFlag
-Helps analysts inspect financial transactions and flag suspicious activity directly in SQL.
+# NewsBuzz
+Helps readers browse categorized live news and turn articles into quick summaries, tweets, or blog posts.
 
 ## Features
-- SQL queries that analyze financial transaction records for unusual behavior
-- Anomaly detection built with CTEs, window functions, and aggregations
-- Indexing strategies to speed up fraud-check queries on large tables
-- Structured SQL workflow for reviewing and reporting flagged transactions
+- Live news feed powered by the Times of India API
+- Category filtering for News, Business, Sports, and Entertainment
+- On-demand AI generation via a Node.js backend to create article summaries
+- One-click conversion of articles into tweet and blog-post drafts
+- Responsive interface built with React, Vite, and Tailwind CSS
 
 ## Tech Stack
-MySQL, SQL, Data Analysis
+JavaScript, React.js, Vite, Tailwind CSS, Node.js, Times of India API
 
 ## Run it locally
 1. Clone the repo:
    ```bash
-   git clone [https://github.com/aa-abhishek13/Redflag-fraud-detection-sql.git](https://github.com/aa-abhishek13/Redflag-fraud-detection-sql.git)
-   cd Redflag-fraud-detection-sql
+   git clone [https://github.com/aa-abhishek13/NewsBuzz.git](https://github.com/aa-abhishek13/NewsBuzz.git)
+   cd NewsBuzz
