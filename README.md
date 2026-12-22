@@ -1,8 +1,17 @@
-# React + Vite
+# RedFlag
+Helps analysts inspect financial transactions and flag suspicious activity directly in SQL.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Features
+- SQL queries that analyze financial transaction records for unusual behavior
+- Anomaly detection built with CTEs, window functions, and aggregations
+- Indexing strategies to speed up fraud-check queries on large tables
+- Structured SQL workflow for reviewing and reporting flagged transactions
 
-Currently, two official plugins are available:
+## Tech Stack
+MySQL, SQL, Data Analysis
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Run it locally
+1. Clone the repo:
+   ```bash
+   git clone [https://github.com/aa-abhishek13/Redflag-fraud-detection-sql.git](https://github.com/aa-abhishek13/Redflag-fraud-detection-sql.git)
+   cd Redflag-fraud-detection-sql
